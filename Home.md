@@ -36,10 +36,10 @@ _Date_
 ## UX  
  
 **UX Master File (Wires, App Map, User Flows)**  
-(add sketch file link here)  
+https://www.dropbox.com/s/rvgrf48dv8ne8zf/vp_app%20wires.sketch?dl=0  
  
 ***
  
 _May 10_  
 **Wireframe Prototype**  
-https://www.dropbox.com/s/rvgrf48dv8ne8zf/vp_app%20wires.sketch?dl=0
+(add prototype link here)  
