@@ -3,14 +3,14 @@
 ## Specifications  
  
 **Style Sheet (Google Sheet)**  
-https://docs.google.com/spreadsheets/d/1pHXhbTsaoSJxf22hp25hVy2jNzzvrn8v6vXoe92Zn4w/edit?usp=sharing  
+(add google docs link here)  
 _(ARGB Color value info - https://coderwall.com/p/dedqca/argb-colors-in-android)_  
 
 **Animation Spec (Google Sheet)**  
-https://docs.google.com/spreadsheets/d/1sr65d_6E5RFlWl1FxhP9RSiY4Cdp25YHMdjbPilnUag/edit?usp=sharing  
+(add dropbox link here)    
  
 **Scaling Redlines (As of 00/00)**  
-https://www.dropbox.com/s/kerp5bi0zyfe2pw/Tracker_specs.pdf?dl=0  
+(add dropbox link here)    
  
 **Cut Graphics - Android**  
 (add dropbox link here)  
@@ -21,15 +21,15 @@ https://www.dropbox.com/s/kerp5bi0zyfe2pw/Tracker_specs.pdf?dl=0
 ## Design  
  
 **Design Master File**  
-https://sketch.cloud/s/0ApPe  
+(add sketch file link here) 
  
 ***
  
-_Feb 12_  
+_Date_  
 **All Views Prototype**  
 (add prototype link here)  
  
-_Feb 1_  
+_Date_  
 **Design Direction**  
 (add prototype link here)  
  
@@ -40,6 +40,6 @@ _Feb 1_
  
 ***
  
-_Feb 1_  
+_May 10_  
 **Wireframe Prototype**  
 (add prototype link here)
