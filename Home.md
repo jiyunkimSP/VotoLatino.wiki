@@ -4,7 +4,6 @@
  
 **Style Sheet (Google Sheet)**  
 (add google docs link here)  
-_(ARGB Color value info - https://coderwall.com/p/dedqca/argb-colors-in-android)_  
 
 **Animation Spec (Google Sheet)**  
 (add dropbox link here)    
@@ -35,8 +34,13 @@ _Date_
  
 ## UX  
  
-**UX Master File (Wires, App Map, User Flows)**  
-https://www.dropbox.com/s/rvgrf48dv8ne8zf/vp_app%20wires.sketch?dl=0  
+**UX Master Sketch File (Wires, App Map, User Flows)**  
+vp_app wires
+https://www.dropbox.com/s/rvgrf48dv8ne8zf/vp_app%20wires.sketch?dl=0 
+
+**Sketch Cloud**  
+https://sketch.cloud/s/br2j5
+ 
  
 ***
  
